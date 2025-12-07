@@ -1,4 +1,28 @@
 [
+            {
+        "name": "Fortitude",
+        "description": "A lightweight, fluent, middleware-powered fake server for advanced HTTP testing.",
+        "created_at": 1765134636,
+        "modified_at": 1765134636,
+        "url": "https://github.com/Timmoth/Fortitude",
+        "tags": [
+            "csharp",
+            "dotnet",
+            "library",
+            "docker"
+        ]
+    },
+        {
+        "name": "Pitch Learn",
+        "description": "Interactive MIDI Piano Tutor.",
+        "created_at": 1759860572,
+        "modified_at": 1759860572,
+        "url": "https://pitchlearn.com",
+        "tags": [
+            "javascript",
+            "tailwind"
+        ]
+    },
     {
         "name": "Wikiweave",
         "description": "AI Generated structured wiki where knowledge is organized as a network of entities.",
