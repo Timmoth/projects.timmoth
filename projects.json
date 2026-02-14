@@ -1,4 +1,20 @@
 [
+                        {
+        "name": "RackPeek",
+        "description": "Web / CLI tool to discover, manage, and document your IT infrastructure and home lab.",
+        "created_at": 1771098015,
+        "modified_at": 1771098015,
+        "url": "https://github.com/Timmoth/RackPeek",
+        "tags": [
+            "csharp",
+            "dotnet",
+            "homelab",
+            "docker",
+            "CLI",
+            "infra"
+        ]
+    },
+            
             {
         "name": "Fortitude",
         "description": "A lightweight, fluent, middleware-powered fake server for advanced HTTP testing.",
