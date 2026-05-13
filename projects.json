@@ -1,5 +1,22 @@
 [
     {
+        "name": "Right to Complain",
+        "description": "A UK weather grievance calculator — have you actually earned the right to moan?",
+        "description_short": "Score your right to moan about the UK weather, by postcode.",
+        "description_long": "Enter a UK city or postcode and get a 0–100 score for how much right you actually have to complain about your local weather, with a comparison against the UK average and head-to-head city duels. A playful static web app backed by real climate data and a custom rain-canvas backdrop.",
+        "created_at": 1778680800,
+        "modified_at": 1778680800,
+        "url": "https://right-to-complain.co.uk/",
+        "tags": [
+            "weather",
+            "uk",
+            "javascript",
+            "tailwind",
+            "web",
+            "fun"
+        ]
+    },
+    {
         "name": "SolarWhen",
         "description": "Free UK solar generation forecast API — no signup, no key.",
         "description_short": "Hourly solar forecasts for any UK postcode, free and keyless.",
