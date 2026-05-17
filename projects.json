@@ -1,5 +1,22 @@
 [
     {
+        "name": "ai-learn",
+        "description": "AI-generated lessons with audio narration, published as a static site.",
+        "description_short": "AI-written courses with audio narration — a static learn-anything site.",
+        "description_long": "An automated learning platform that uses Claude Code to research and write lessons from scratch, then renders accompanying audio narration via a self-hosted Kokoro-FastAPI text-to-speech server. A Python CLI orchestrates lesson generation, audio rendering, and grouping into ordered courses, with a customisable TTS phonetic dictionary for cleaner narration. The whole thing builds into a static site (Tailwind via CDN, HTML5 audio) and publishes through GitHub Actions to GitHub Pages.",
+        "created_at": 1779019200,
+        "modified_at": 1779019200,
+        "url": "https://ai-learn.timmoth.com/",
+        "tags": [
+            "python",
+            "ai",
+            "tts",
+            "static-site",
+            "education",
+            "automation"
+        ]
+    },
+    {
         "name": "Right to Complain",
         "description": "A UK weather grievance calculator — have you actually earned the right to moan?",
         "description_short": "Score your right to moan about the UK weather, by postcode.",
